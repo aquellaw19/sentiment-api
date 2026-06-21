@@ -1,0 +1,28 @@
+{
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "CPython 3.11.9",
+  "startedAt": "2026-06-16T18:32:06.688279Z",
+  "program": "C:\\Users\\Aquella\\Documents\\github\\sentiment-api\\src\\train.py",
+  "codePath": "src\\train.py",
+  "codePathLocal": "src\\train.py",
+  "git": {
+    "remote": "https://github.com/aquellaw19/sentiment-api.git",
+    "commit": "16987586e133ed3263c44288341a47e87fd50e8c"
+  },
+  "email": "aquella.warner@gmail.com",
+  "root": "C:\\Users\\Aquella\\Documents\\github\\sentiment-api",
+  "host": "DESKTOP-MEC36EO",
+  "executable": "C:\\Users\\Aquella\\Documents\\github\\sentiment-api\\.venv\\Scripts\\python.exe",
+  "cpu_count": 12,
+  "cpu_count_logical": 16,
+  "disk": {
+    "/": {
+      "total": "999555067904",
+      "used": "395534544896"
+    }
+  },
+  "memory": {
+    "total": "16849256448"
+  },
+  "writerId": "43d697x0xlmiphi1i42enj40e3fi6tye"
+}

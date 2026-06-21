@@ -1,0 +1,47 @@
+_wandb:
+    value:
+        cli_version: 0.27.2
+        e:
+            fbus3xnc2cqu9s9ncx95fued4scajmtr:
+                codePath: src\train.py
+                codePathLocal: src\train.py
+                cpu_count: 12
+                cpu_count_logical: 16
+                disk:
+                    /:
+                        total: "999555067904"
+                        used: "395190616064"
+                email: aquella.warner@gmail.com
+                executable: C:\Users\Aquella\Documents\github\sentiment-api\.venv\Scripts\python.exe
+                git:
+                    commit: 16987586e133ed3263c44288341a47e87fd50e8c
+                    remote: https://github.com/aquellaw19/sentiment-api.git
+                host: DESKTOP-MEC36EO
+                memory:
+                    total: "16849256448"
+                os: Windows-10-10.0.26200-SP0
+                program: C:\Users\Aquella\Documents\github\sentiment-api\src\train.py
+                python: CPython 3.11.9
+                root: C:\Users\Aquella\Documents\github\sentiment-api
+                startedAt: "2026-06-16T18:27:25.811716Z"
+                writerId: fbus3xnc2cqu9s9ncx95fued4scajmtr
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 11
+                - 49
+                - 51
+            "2":
+                - 1
+                - 11
+                - 49
+                - 51
+            "4": 3.11.9
+            "5": 0.27.2
+            "6": 5.12.1
+            "8":
+                - 3
+            "12": 0.27.2
+            "13": windows-amd64
